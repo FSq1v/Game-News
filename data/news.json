@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-27T05:55:37+09:00",
+ "updated_at": "2026-12-27T09:51:35+09:00",
  "sources": [
   {
    "id": "rss:4Gamer",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -14,7 +14,7 @@
    "ok": true,
    "count": 40,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -22,7 +22,7 @@
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -30,7 +30,7 @@
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -46,7 +46,7 @@
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -54,7 +54,7 @@
    "ok": true,
    "count": 29,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -62,7 +62,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -70,7 +70,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -78,7 +78,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -86,7 +86,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -94,7 +94,7 @@
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -102,7 +102,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -110,7 +110,7 @@
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -118,7 +118,7 @@
    "ok": true,
    "count": 30,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -126,7 +126,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -134,7 +134,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -142,7 +142,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "ai"
   },
   {
@@ -150,7 +150,7 @@
    "ok": true,
    "count": 15,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "ai"
   },
   {
@@ -158,7 +158,7 @@
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "ai"
   },
   {
@@ -166,7 +166,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "ai"
   },
   {
@@ -174,7 +174,7 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "ai"
   },
   {
@@ -182,7 +182,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "ai"
   },
   {
@@ -190,7 +190,7 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "ai"
   },
   {
@@ -198,7 +198,7 @@
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "ai"
   },
   {
@@ -206,7 +206,7 @@
    "ok": true,
    "count": 50,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -214,7 +214,7 @@
    "ok": true,
    "count": 2,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -222,7 +222,7 @@
    "ok": true,
    "count": 60,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   },
   {
@@ -230,11 +230,168 @@
    "ok": true,
    "count": 60,
    "error": null,
-   "last_success": "2026-12-27T05:55:37+09:00",
+   "last_success": "2026-12-27T09:51:35+09:00",
    "genre": "game"
   }
  ],
  "news": [
+  {
+   "id": "n_8e522e50fcad",
+   "title": "敵も味方もノリノリでキルしちゃう『デモンズナイトフィーバー』プレイレポ/名越稔洋氏11か月ぶりにX投稿で注目集まる/『SEKIRO』アニメ映画が“実は編集版だった”ため製作委員会が謝罪【週刊スパラン12/18～】",
+   "link": "http://www.gamespark.jp/article/2026/12/27/176574.html",
+   "summary": "1週間のゲーム業界の話題もこれを見るだけ！",
+   "source": "Game*Spark",
+   "region": "jp",
+   "genre": "game",
+   "platforms": [],
+   "image": "http://www.gamespark.jp/imgs/rss/1235201.jpg",
+   "published_at": "2026-12-27T09:00:03+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00"
+  },
+  {
+   "id": "n_eac44abbded9",
+   "title": "新作はさておき、ニコラス・ケイジ主演の犯罪スリラーが今、Netflixで大ヒット中だ",
+   "link": "https://www.polygon.com/nicolas-cage-the-retirement-plan-netflix-success/",
+   "summary": "Nicolas Cage has plenty of movies that deserved better. And one has found streaming success on Netflix.",
+   "source": "Polygon",
+   "region": "global",
+   "genre": "game",
+   "platforms": [],
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/the-retirement-plan.jpg",
+   "published_at": "2026-12-27T08:00:17+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00",
+   "title_original": "Forget New Releases, Nicolas Cage's Crime Thriller Is Winning Netflix Right Now",
+   "translated": true
+  },
+  {
+   "id": "n_61fc0b2b682b",
+   "title": "電通が社内問い合わせをTeamsに一本化 約2.2万人の窓口をAI前提でどう再構築した？",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+   "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AI",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "genre": "ai",
+   "platforms": [],
+   "image": null,
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00"
+  },
+  {
+   "id": "n_5897e25a10b5",
+   "title": "日立・阿部副社長に聞くフィジカルAIの展望 20兆円市場と「暗黙知の継承」",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+   "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "genre": "ai",
+   "platforms": [],
+   "image": null,
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00"
+  },
+  {
+   "id": "n_99fe445705fd",
+   "title": "今から分かる「キオクシア」 旧東芝メモリの半導体大手、なぜ話題？ “爆益”の理由は？ 【取材記事まとめ】",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+   "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "genre": "ai",
+   "platforms": [],
+   "image": null,
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00"
+  },
+  {
+   "id": "n_4a6264417ff4",
+   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」 NVIDIAと挑む“脳”の開発",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+   "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+   "source": "ITmedia AI+",
+   "region": "jp",
+   "genre": "ai",
+   "platforms": [],
+   "image": null,
+   "published_at": "2026-12-27T08:00:00+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00"
+  },
+  {
+   "id": "n_029e8663c5e4",
+   "title": "ある歯科医が、患者にポケモンカードと根管治療を交換できるようにしている",
+   "link": "https://kotaku.com/dentist-allows-patients-to-trade-pokemon-cards-for-root-canals-2001013707",
+   "summary": "Dr. David Ochoa, a Pokémon collector and dental hygienist out of central Mexico, has introduced an unusual new payment p",
+   "source": "Kotaku",
+   "region": "global",
+   "genre": "game",
+   "platforms": [],
+   "image": "https://kotaku.com/app/uploads/2026/12/pokemonsmile.jpg",
+   "published_at": "2026-12-27T07:59:08+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00",
+   "title_original": "Dentist Allows Patients To Trade Pokémon Cards For Root Canals",
+   "translated": true
+  },
+  {
+   "id": "n_42ed19beb59d",
+   "title": "新たに発見された設計資料によると、『ゴールデンアイ 007』の当初の企画案は『バーチャ・コップ』の模倣だったことが明らかになった",
+   "link": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
+   "summary": "Without a clear sense of what a console shooter was capable of, or even the Nintendo 64's controller scheme, Bond's poly",
+   "source": "Kotaku",
+   "region": "global",
+   "genre": "game",
+   "platforms": [
+    "Switch"
+   ],
+   "image": "https://kotaku.com/app/uploads/2021/10/764b83b5e0632dd657f6e8ae469b1c6f-1280x720.jpg",
+   "published_at": "2026-12-27T06:54:12+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00",
+   "title_original": "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
+   "translated": true
+  },
+  {
+   "id": "n_1088c21ad796",
+   "title": "北朝鮮による仮想通貨ハッキングは、AIとソーシャルエンジニアリングを駆使して行われていると報じられている",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h",
+   "source": "TechCrunch AI",
+   "region": "global",
+   "genre": "ai",
+   "platforms": [],
+   "image": null,
+   "published_at": "2026-12-27T06:30:32+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00",
+   "title_original": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "translated": true
+  },
+  {
+   "id": "n_d63c8b23dca8",
+   "title": "『アベンジャーズ：ドゥームズデイ』の監督陣、女性X-メンがドゥームに対して脇役に回った理由を明かす",
+   "link": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
+   "summary": "The new film 'Avengers: Doomsday' had a problem with female characters. Where were the female X-Men heroes?",
+   "source": "Polygon",
+   "region": "global",
+   "genre": "game",
+   "platforms": [],
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg",
+   "published_at": "2026-12-27T06:00:17+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00",
+   "title_original": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
+   "translated": true
+  },
+  {
+   "id": "n_d2a66caf9e80",
+   "title": "バットマンの新作映画は、コミック版とは（かなり）R指定的な変更が加えられている",
+   "link": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
+   "summary": "“It shows how powerful and savage he is.”",
+   "source": "Polygon",
+   "region": "global",
+   "genre": "game",
+   "platforms": [],
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knightfallpt2_knightquest_still_3840x2160_07.jpg",
+   "published_at": "2026-12-27T06:00:17+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00",
+   "title_original": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
+   "translated": true
+  },
   {
    "id": "n_996bd9e6c670",
    "title": "マーベルが2027年に『ハルク』を正式にリブートする",
@@ -358,21 +515,6 @@
    "translated": true
   },
   {
-   "id": "n_3da1cdb7ddd0",
-   "title": "『Thief: The Tarnished Mirror』は、『Thief』シリーズにとって26年ぶりの最高の公式追加コンテンツだが、そのすべてはファンが作成したミッションのおかげだ",
-   "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
-   "summary": "Total fan mission victory.",
-   "source": "PC Gamer",
-   "region": "global",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/sGAFEK9vNZoD6zuPFq78Q3-1920-80.jpg",
-   "published_at": "2026-12-27T03:00:00+09:00",
-   "first_seen": "2026-12-27T05:55:37+09:00",
-   "title_original": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
-   "translated": true
-  },
-  {
    "id": "n_e9db0ed2b84c",
    "title": "昆虫の脳による『Doom』プレイ、両眼視の重なり、そして踊るAmazonスピーカー――これらは2026年のハードウェア分野におけるハイライトのほんの一部に過ぎません",
    "link": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
@@ -385,6 +527,21 @@
    "published_at": "2026-12-27T03:00:00+09:00",
    "first_seen": "2026-12-27T05:55:37+09:00",
    "title_original": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+   "translated": true
+  },
+  {
+   "id": "n_3da1cdb7ddd0",
+   "title": "『Thief: The Tarnished Mirror』は、『Thief』シリーズにとって26年ぶりの最高の公式追加コンテンツだが、そのすべてはファンが作成したミッションのおかげだ",
+   "link": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-is-the-best-official-addition-to-thief-in-26-years-but-we-owe-it-all-to-the-fan-missions/",
+   "summary": "Total fan mission victory.",
+   "source": "PC Gamer",
+   "region": "global",
+   "genre": "game",
+   "platforms": [],
+   "image": "https://cdn.mos.cms.futurecdn.net/sGAFEK9vNZoD6zuPFq78Q3-1920-80.jpg",
+   "published_at": "2026-12-27T03:00:00+09:00",
+   "first_seen": "2026-12-27T05:55:37+09:00",
+   "title_original": "Thief: The Tarnished Mirror is the best official addition to Thief in 26 years, but we owe it all to the fan missions",
    "translated": true
   },
   {
@@ -495,6 +652,21 @@
    "translated": true
   },
   {
+   "id": "n_10d6f702af93",
+   "title": "スタイリッシュ荒ぶりリズムゲーム『UNBEATABLE』24時間限定で無料配布中、Epic Gamesストアにて。定価3200円の高評価ゲーム",
+   "link": "https://automaton-media.com/articles/newsjp/20261227-487324/",
+   "summary": "Epic Gamesストアにて12月27日、『UNBEATABLE』の無料配布が開始された。配布期間は12月28日午前1時まで。",
+   "source": "AUTOMATON",
+   "region": "jp",
+   "genre": "game",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261227-487324-header.jpg",
+   "published_at": "2026-12-27T01:00:54+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00"
+  },
+  {
    "id": "n_0e26789bfc7d",
    "title": "『バーチャファイター クロスロード』は、2027年に注目すべき格闘ゲームとなりそうだ",
    "link": "https://www.videogameschronicle.com/features/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027/",
@@ -540,21 +712,6 @@
    "translated": true
   },
   {
-   "id": "n_cc7458e44f93",
-   "title": "『スターデューバレー』は今もなお「ほっこり系ゲーム」の王者であり、それは実に健全なことだ",
-   "link": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-   "summary": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
-   "source": "PC Gamer",
-   "region": "global",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/WCJ7ZqY3vFxvUrRA854eFk-1920-80.jpg",
-   "published_at": "2026-12-27T01:00:00+09:00",
-   "first_seen": "2026-12-27T01:27:17+09:00",
-   "title_original": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-   "translated": true
-  },
-  {
    "id": "n_180b30e4b2e6",
    "title": "Razer Wolverine V4 Proは、2026年に私が試用した製品の中で最高の一品です。旧モデルをさらに進化させるとともに、カスタマイズ機能もたっぷりと盛り込まれています。",
    "link": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
@@ -570,48 +727,18 @@
    "translated": true
   },
   {
-   "id": "n_142030027a39",
-   "title": "ロバート・ダウニー・Jr.は、『アベンジャーズ：シークレット・ウォーズ』へのカメオ出演をほのめかしたのか？",
-   "link": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
-   "summary": "Doom's Christmas list sure does feature a lot of characters who didn't appear in Avengers: Doomsday",
-   "source": "Polygon",
+   "id": "n_cc7458e44f93",
+   "title": "『スターデューバレー』は今もなお「ほっこり系ゲーム」の王者であり、それは実に健全なことだ",
+   "link": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
+   "summary": "\"But actually Stardew Valley was based on Harves—\" shhhhhhh.",
+   "source": "PC Gamer",
    "region": "global",
    "genre": "game",
    "platforms": [],
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-doctor-doom.jpeg",
-   "published_at": "2026-12-27T00:51:41+09:00",
+   "image": "https://cdn.mos.cms.futurecdn.net/WCJ7ZqY3vFxvUrRA854eFk-1920-80.jpg",
+   "published_at": "2026-12-27T01:00:00+09:00",
    "first_seen": "2026-12-27T01:27:17+09:00",
-   "title_original": "Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?",
-   "translated": true
-  },
-  {
-   "id": "n_bbb81ce3e163",
-   "title": "『エルデンリング』のほぼ完璧なオープンワールドの秘訣は、あなたが思っているものとは違う",
-   "link": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
-   "summary": "A new Elden Ring release takes as closer look at FromSoftware's world design and how the RPG developer pulled off its am",
-   "source": "Polygon",
-   "region": "global",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/25505194/cerulean_coast_elden_ring_24.jpg",
-   "published_at": "2026-12-27T00:30:17+09:00",
-   "first_seen": "2026-12-27T01:27:17+09:00",
-   "title_original": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
-   "translated": true
-  },
-  {
-   "id": "n_fefba13cd2e4",
-   "title": "2026年、ビデオゲームに登場する最も奇妙な小さなキャラクターたち、ランキング",
-   "link": "https://www.polygon.com/best-video-game-weirdos-2026/",
-   "summary": "From scholarly body-snatchers to killer clowns, games turned out a bumper crop of eccentric characters this year",
-   "source": "Polygon",
-   "region": "global",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/biddy-blas.avif",
-   "published_at": "2026-12-27T00:30:17+09:00",
-   "first_seen": "2026-12-27T01:27:17+09:00",
-   "title_original": "2026’s Weirdest Little Guys in Video Games, Ranked",
+   "title_original": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
    "translated": true
   },
   {
@@ -699,23 +826,6 @@
    "translated": true
   },
   {
-   "id": "n_ac8c800cce1f",
-   "title": "PC Gamer Hardware Awards：2026年のベストゲーミングCPUは……Intel Core Ultra 7 270K Plus",
-   "link": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
-   "summary": "Yes, really, an Intel chip.",
-   "source": "PC Gamer",
-   "region": "global",
-   "genre": "game",
-   "platforms": [
-    "PC"
-   ],
-   "image": "https://cdn.mos.cms.futurecdn.net/c3m2Y3F67GkjA3BBWtchAX-1920-80.png",
-   "published_at": "2026-12-26T23:00:00+09:00",
-   "first_seen": "2026-12-27T01:27:17+09:00",
-   "title_original": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
-   "translated": true
-  },
-  {
    "id": "n_3b6c57f1d96f",
    "title": "ネット上でどんなことが言われていようとも、私は自分のSteam Machineが本当に大好きだし、Valveには信念を貫いてほしい",
    "link": "https://www.pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns/",
@@ -730,6 +840,23 @@
    "published_at": "2026-12-26T23:00:00+09:00",
    "first_seen": "2026-12-27T01:27:17+09:00",
    "title_original": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns",
+   "translated": true
+  },
+  {
+   "id": "n_ac8c800cce1f",
+   "title": "PC Gamer Hardware Awards：2026年のベストゲーミングCPUは……Intel Core Ultra 7 270K Plus",
+   "link": "https://www.pcgamer.com/hardware/processors/pc-gamer-hardware-awards-the-best-gaming-cpu-of-2026-is-the-intel-core-ultra-7-270k-plus/",
+   "summary": "Yes, really, an Intel chip.",
+   "source": "PC Gamer",
+   "region": "global",
+   "genre": "game",
+   "platforms": [
+    "PC"
+   ],
+   "image": "https://cdn.mos.cms.futurecdn.net/c3m2Y3F67GkjA3BBWtchAX-1920-80.png",
+   "published_at": "2026-12-26T23:00:00+09:00",
+   "first_seen": "2026-12-27T01:27:17+09:00",
+   "title_original": "PC Gamer Hardware Awards: The best gaming CPU of 2026 is… the Intel Core Ultra 7 270K Plus",
    "translated": true
   },
   {
@@ -910,6 +1037,19 @@
    "first_seen": "2026-12-27T01:27:17+09:00"
   },
   {
+   "id": "n_54fe93a4849d",
+   "title": "『Escape from Tarkov』シーズン2まもなく開幕、舞台は青ヘル「国連軍」が支配する“if世界”。新マップに新ボス、「歩きながら弾込め」など新要素も",
+   "link": "https://automaton-media.com/articles/newsjp/20261226-487309/",
+   "summary": "Battlestate Gamesは12月26日、『Escape from Tarkov』のシーズン2「UNTAR Control」を開始した。",
+   "source": "AUTOMATON",
+   "region": "jp",
+   "genre": "game",
+   "platforms": [],
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261226-487309-header.jpg",
+   "published_at": "2026-12-26T19:53:42+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00"
+  },
+  {
    "id": "n_e78de650ba4b",
    "title": "「恐怖診断テスト」の結果で内容が変わるホラーゲーム『恐応研式 恐怖診断』に“最大4人”のオンラインマルチ追加へ。2027年1月6日に無料アプデ予定",
    "link": "https://news.denfaminicogamer.jp/news/261226o",
@@ -979,6 +1119,19 @@
    "image": "http://www.gamespark.jp/imgs/rss/1235352.jpg",
    "published_at": "2026-12-26T18:45:02+09:00",
    "first_seen": "2026-12-26T19:03:19+09:00"
+  },
+  {
+   "id": "n_adaaf32d18d9",
+   "title": "​おまけだけど、やっぱり嬉しい、喜び方もいろいろ。AUTOMATONライター陣が選ぶ「2026年で一番嬉しかった実績（トロフィー）」 大賞",
+   "link": "https://automaton-media.com/articles/columnjp/automaton-awards-2026-trophy-20261226-487255/",
+   "summary": "本稿では、年末企画第1弾としてAUTOMATONライター陣が「今年一番嬉しかった実績」をピックアップ。",
+   "source": "AUTOMATON",
+   "region": "jp",
+   "genre": "game",
+   "platforms": [],
+   "image": "https://automaton-media.com/wp-content/uploads/2026/12/automaton-awards-2026-trophy-20261226-487255-header.jpg",
+   "published_at": "2026-12-26T18:34:30+09:00",
+   "first_seen": "2026-12-27T09:51:35+09:00"
   },
   {
    "id": "n_d704ea39738d",
@@ -1754,21 +1907,6 @@
    "first_seen": "2026-12-26T07:57:43+09:00"
   },
   {
-   "id": "n_255d8b6c8ee1",
-   "title": "2026年、AIは資本主義下における「倫理的消費の限界」に達した",
-   "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-   "summary": "Trying to avoid it has become almost impossible, but I ain't giving up.",
-   "source": "PC Gamer",
-   "region": "global",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://cdn.mos.cms.futurecdn.net/9dodV2e5ccUenR7vaGRtN5-1920-80.jpg",
-   "published_at": "2026-12-26T01:00:00+09:00",
-   "first_seen": "2026-12-26T02:48:02+09:00",
-   "title_original": "In 2026 AI reached its no ethical consumption under capitalism moment",
-   "translated": true
-  },
-  {
    "id": "n_be56f5f19fcf",
    "title": "NASに妙にハマって、夜や週末をDockerコンテナのインストールに費やすことには、いつから始めても遅すぎることはない、と学びました",
    "link": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
@@ -1781,6 +1919,21 @@
    "published_at": "2026-12-26T01:00:00+09:00",
    "first_seen": "2026-12-26T02:48:02+09:00",
    "title_original": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+   "translated": true
+  },
+  {
+   "id": "n_255d8b6c8ee1",
+   "title": "2026年、AIは資本主義下における「倫理的消費の限界」に達した",
+   "link": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+   "summary": "Trying to avoid it has become almost impossible, but I ain't giving up.",
+   "source": "PC Gamer",
+   "region": "global",
+   "genre": "game",
+   "platforms": [],
+   "image": "https://cdn.mos.cms.futurecdn.net/9dodV2e5ccUenR7vaGRtN5-1920-80.jpg",
+   "published_at": "2026-12-26T01:00:00+09:00",
+   "first_seen": "2026-12-26T02:48:02+09:00",
+   "title_original": "In 2026 AI reached its no ethical consumption under capitalism moment",
    "translated": true
   },
   {
@@ -3073,19 +3226,6 @@
    "platforms": [],
    "image": "https://news.denfaminicogamer.jp/wp-content/uploads/2026/12/vrmmate_press-1-1024x576.png",
    "published_at": "2026-12-25T17:00:06+09:00",
-   "first_seen": "2026-12-25T19:37:10+09:00"
-  },
-  {
-   "id": "n_6374da576001",
-   "title": "『DEATH STRANDING 2: ON THE BEACH』はなぜ長距離配送ルートを足したのか―テンポ重視の拠点配置が薄めた「デススト」らしさ【CEDEC+KYUSHU 2026】",
-   "link": "http://www.gamespark.jp/article/2026/12/25/176524.html",
-   "summary": "「CEDEC+KYUSHU 2026」セッション「『DEATH STRANDING』シリーズと世界観」のレポートをお届け。",
-   "source": "Game*Spark",
-   "region": "jp",
-   "genre": "game",
-   "platforms": [],
-   "image": "http://www.gamespark.jp/imgs/rss/1234559.jpg",
-   "published_at": "2026-12-25T17:00:03+09:00",
    "first_seen": "2026-12-25T19:37:10+09:00"
   },
   {
@@ -4618,81 +4758,6 @@
    "translated": true
   },
   {
-   "id": "n_b49a93f5a9c3",
-   "title": "ファミ通売上ランキング：26年12月14日～26年12月20日",
-   "link": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26",
-   "summary": "Famitsu has published its estimated physical game software data for Japan for the week of …",
-   "source": "Gematsu",
-   "region": "global",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Famitsu-Sales_12-24-26.webp",
-   "published_at": "2026-12-24T22:06:00+09:00",
-   "first_seen": "2026-12-25T02:46:40+09:00",
-   "title_original": "Famitsu Sales: 12/14/26 – 12/20/26",
-   "translated": true
-  },
-  {
-   "id": "n_6853dffbe386",
-   "title": "カプコンの最近の成功の秘訣は何だろうか？同社によれば、それは優れた品質保証（QA）にあるという――「カプコンがこれまでの成果を上げることができた大きな要因」だとしている。",
-   "link": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
-   "summary": "Quality Assurance workers are often the unsung heroes of game development, but Capcom depends on them - and praises them",
-   "source": "Eurogamer",
-   "region": "global",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://assetsio.gnwcdn.com/capcom-q1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "published_at": "2026-12-24T21:41:10+09:00",
-   "first_seen": "2026-12-25T02:46:40+09:00",
-   "title_original": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
-   "translated": true
-  },
-  {
-   "id": "n_a0f82f25ce7c",
-   "title": "2026年の終わりが近づく中、生成AI型マルウェアによる攻撃でさらに2つの被害が確認された。その中には、人気のあるROMサイトや、インディーゲームのSteamワークショップページも含まれている。",
-   "link": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
-   "summary": "As 2026 comes to a close, AI-powered malware attacks have taken two more victims: the Steam Workshop page for indie top-",
-   "source": "Eurogamer",
-   "region": "global",
-   "genre": "game",
-   "platforms": [
-    "PC"
-   ],
-   "image": "https://assetsio.gnwcdn.com/brotato1.jpg?width=690&quality=85&format=jpg&auto=webp",
-   "published_at": "2026-12-24T21:40:10+09:00",
-   "first_seen": "2026-12-25T02:46:40+09:00",
-   "title_original": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
-   "translated": true
-  },
-  {
-   "id": "n_38ee365ff56c",
-   "title": "VGCからメリークリスマス！",
-   "link": "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
-   "summary": "Look out for our 2027 features and regular Patreon videos",
-   "source": "VGC",
-   "region": "global",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-24-120807.jpg",
-   "published_at": "2026-12-24T21:24:52+09:00",
-   "first_seen": "2026-12-25T02:46:40+09:00",
-   "title_original": "Merry Christmas from VGC!",
-   "translated": true
-  },
-  {
-   "id": "n_7862ac47ac76",
-   "title": "注目の基本プレイ無料どうぶつライフシム『WonderPaws』来年1月21日よりベータテスト開催へ。もふもふ動物たちと大都市生活、薬を飲めば自分も“ケモノ化”",
-   "link": "https://automaton-media.com/articles/newsjp/20261224-486987/",
-   "summary": "Farlight Gamesは12月24日、都市型ライフシミュレーションゲーム『WonderPaws』のクローズドベータテストを2027年1月21日より実施するとし、参加者の募集を開始した。",
-   "source": "AUTOMATON",
-   "region": "jp",
-   "genre": "game",
-   "platforms": [],
-   "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261224-486987-header.jpg",
-   "published_at": "2026-12-24T21:00:03+09:00",
-   "first_seen": "2026-12-25T02:46:40+09:00"
-  },
-  {
    "id": "n_ec3aab4dd015",
    "title": "夜空はあなたのサーバーファームではありません",
    "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
@@ -4773,73 +4838,6 @@
    "image": null,
    "published_at": "2026-12-24T12:17:01+09:00",
    "first_seen": "2026-12-24T19:41:15+09:00"
-  },
-  {
-   "id": "n_0c0549c32e9e",
-   "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-   "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "genre": "ai",
-   "platforms": [],
-   "image": null,
-   "published_at": "2026-12-24T12:04:00+09:00",
-   "first_seen": "2026-12-24T19:41:15+09:00"
-  },
-  {
-   "id": "n_159f1df5711e",
-   "title": "Museで確定申告準備も 「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-   "summary": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "genre": "ai",
-   "platforms": [],
-   "image": null,
-   "published_at": "2026-12-24T10:53:17+09:00",
-   "first_seen": "2026-12-24T12:17:12+09:00"
-  },
-  {
-   "id": "n_4403f901e1bc",
-   "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-   "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-   "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "genre": "ai",
-   "platforms": [],
-   "image": null,
-   "published_at": "2026-12-24T10:51:08+09:00",
-   "first_seen": "2026-12-24T12:17:12+09:00"
-  },
-  {
-   "id": "n_9550fdf2ee9f",
-   "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-   "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
-   "source": "ITmedia AI+",
-   "region": "jp",
-   "genre": "ai",
-   "platforms": [],
-   "image": null,
-   "published_at": "2026-12-24T09:40:42+09:00",
-   "first_seen": "2026-12-24T12:17:12+09:00"
-  },
-  {
-   "id": "n_afb5de3acfc7",
-   "title": "サム・アルトマン氏が新たな連邦機関の設置を提案、「AIの安全性には連邦政府の関与が必要だ」と述べる",
-   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-   "source": "TechCrunch AI",
-   "region": "global",
-   "genre": "ai",
-   "platforms": [],
-   "image": null,
-   "published_at": "2026-12-24T07:19:38+09:00",
-   "first_seen": "2026-12-24T07:58:37+09:00",
-   "title_original": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-   "translated": true
   }
  ],
  "deals": [
@@ -4886,20 +4884,6 @@
    "ends_at": "2027-01-05T03:00:00+09:00"
   },
   {
-   "id": "d_steam_1364780",
-   "store": "steam",
-   "title": "Street Fighter 6",
-   "link": "https://store.steampowered.com/app/1364780/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/ae2c6d4eec1081a702aedcffa3581669772873e7/capsule_231x87_alt_assets_21.jpg?t=1796962430",
-   "price_original": 4990,
-   "price_sale": 2495,
-   "discount": 50,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
    "id": "d_steam_4080220",
    "store": "steam",
    "title": "EA SPORTS FC™ 27",
@@ -4908,6 +4892,20 @@
    "price_original": 9800,
    "price_sale": 3920,
    "discount": 60,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_1364780",
+   "store": "steam",
+   "title": "Street Fighter 6",
+   "link": "https://store.steampowered.com/app/1364780/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/ae2c6d4eec1081a702aedcffa3581669772873e7/capsule_231x87_alt_assets_21.jpg?t=1796962430",
+   "price_original": 4990,
+   "price_sale": 2495,
+   "discount": 50,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
@@ -4928,14 +4926,14 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_1888160",
+   "id": "d_steam_5274480",
    "store": "steam",
-   "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
-   "link": "https://store.steampowered.com/app/1888160/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_231x87_japanese.jpg?t=1748630736",
-   "price_original": 8690,
-   "price_sale": 4345,
-   "discount": 50,
+   "title": "プロやきゅう好きやねん！プロ野球チーム経営シミュレーション－ボールパーク・チャンピオンズ－",
+   "link": "https://store.steampowered.com/app/5274480/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5274480/11ff77bf803d9dceab18bb28e5a8d90b033a2997/capsule_231x87_japanese.jpg?t=1798038022",
+   "price_original": 2400,
+   "price_sale": 2160,
+   "discount": 10,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
@@ -4956,28 +4954,14 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_381210",
+   "id": "d_steam_1888160",
    "store": "steam",
-   "title": "デッドバイデイライト",
-   "link": "https://store.steampowered.com/app/381210/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/capsule_231x87.jpg?t=1797955144",
-   "price_original": 2499,
-   "price_sale": 999,
-   "discount": 60,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_5274480",
-   "store": "steam",
-   "title": "プロやきゅう好きやねん！プロ野球チーム経営シミュレーション－ボールパーク・チャンピオンズ－",
-   "link": "https://store.steampowered.com/app/5274480/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5274480/11ff77bf803d9dceab18bb28e5a8d90b033a2997/capsule_231x87_japanese.jpg?t=1798038022",
-   "price_original": 2400,
-   "price_sale": 2160,
-   "discount": 10,
+   "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "link": "https://store.steampowered.com/app/1888160/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1888160/capsule_231x87_japanese.jpg?t=1748630736",
+   "price_original": 8690,
+   "price_sale": 4345,
+   "discount": 50,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
@@ -4998,6 +4982,20 @@
    "ends_at": null
   },
   {
+   "id": "d_steam_3259780",
+   "store": "steam",
+   "title": "ファイナルファンタジー レゾナンス",
+   "link": "https://store.steampowered.com/app/3259780/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3259780/08c9be490fd97261e31c0b5ebdcfee03173cfc38/header_japanese.jpg?t=1796385715",
+   "price_original": 7678,
+   "price_sale": 6910,
+   "discount": 10,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": "2027-01-05T03:00:00+09:00"
+  },
+  {
    "id": "d_steam_2868840",
    "store": "steam",
    "title": "Slay the Spire 2",
@@ -5012,84 +5010,14 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_3259780",
+   "id": "d_steam_381210",
    "store": "steam",
-   "title": "ファイナルファンタジー レゾナンス",
-   "link": "https://store.steampowered.com/app/3259780/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3259780/bd66d608dc41a24e3dcfa8a68fc7872cd0fed964/capsule_231x87_japanese.jpg?t=1796385715",
-   "price_original": 7678,
-   "price_sale": 6910,
-   "discount": 10,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_3764200",
-   "store": "steam",
-   "title": "BIOHAZARD requiem",
-   "link": "https://store.steampowered.com/app/3764200/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/7b493f4d2547ff29576c58e15fbbcf08536db9d2/capsule_231x87_japanese.jpg?t=1798076642",
-   "price_original": 8990,
-   "price_sale": 5124,
-   "discount": 43,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_1091500",
-   "store": "steam",
-   "title": "サイバーパンク2077",
-   "link": "https://store.steampowered.com/app/1091500/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-   "price_original": 8778,
-   "price_sale": 2633,
-   "discount": 70,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": "2027-01-05T03:00:00+09:00"
-  },
-  {
-   "id": "d_steam_3357650",
-   "store": "steam",
-   "title": "PRAGMATA",
-   "link": "https://store.steampowered.com/app/3357650/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
-   "price_original": 7990,
-   "price_sale": 5273,
-   "discount": 34,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": "2027-01-05T03:00:00+09:00"
-  },
-  {
-   "id": "d_steam_252490",
-   "store": "steam",
-   "title": "Rust",
-   "link": "https://store.steampowered.com/app/252490/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/21aac0b6e20e1ba12f635e7deb730e32a51afbd5/capsule_231x87.jpg?t=1781536981",
-   "price_original": 4600,
-   "price_sale": 2300,
-   "discount": 50,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_4435490",
-   "store": "steam",
-   "title": "Call of Duty®: Modern Warfare® 4",
-   "link": "https://store.steampowered.com/app/4435490/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/733264f0bfe2db164d42ea7f7f19fd5a0b364294/capsule_231x87_japanese.jpg?t=1797360964",
-   "price_original": 9800,
-   "price_sale": 6860,
-   "discount": 30,
+   "title": "デッドバイデイライト",
+   "link": "https://store.steampowered.com/app/381210/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/capsule_231x87.jpg?t=1797955144",
+   "price_original": 2499,
+   "price_sale": 999,
+   "discount": 60,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
@@ -5110,32 +5038,46 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_814380",
+   "id": "d_steam_1091500",
    "store": "steam",
-   "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "link": "https://store.steampowered.com/app/814380/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "price_original": 8360,
-   "price_sale": 4180,
-   "discount": 50,
+   "title": "サイバーパンク2077",
+   "link": "https://store.steampowered.com/app/1091500/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+   "price_original": 8778,
+   "price_sale": 2633,
+   "discount": 70,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
    "ends_at": "2027-01-05T03:00:00+09:00"
   },
   {
-   "id": "d_steam_3101040",
+   "id": "d_steam_3764200",
    "store": "steam",
-   "title": "魔法少女ノ魔女裁判",
-   "link": "https://store.steampowered.com/app/3101040/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101040/90253fb4502d30d4987d8663013a910d44e32609/capsule_231x87.jpg?t=1798311888",
-   "price_original": 3500,
-   "price_sale": 2800,
-   "discount": 20,
+   "title": "BIOHAZARD requiem",
+   "link": "https://store.steampowered.com/app/3764200/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/7b493f4d2547ff29576c58e15fbbcf08536db9d2/capsule_231x87_japanese.jpg?t=1798076642",
+   "price_original": 8990,
+   "price_sale": 5124,
+   "discount": 43,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
    "ends_at": null
+  },
+  {
+   "id": "d_steam_3357650",
+   "store": "steam",
+   "title": "PRAGMATA",
+   "link": "https://store.steampowered.com/app/3357650/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
+   "price_original": 7990,
+   "price_sale": 5273,
+   "discount": 34,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": "2027-01-05T03:00:00+09:00"
   },
   {
    "id": "d_steam_2362060",
@@ -5152,14 +5094,42 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_2638890",
+   "id": "d_steam_4435490",
    "store": "steam",
-   "title": "鬼武者 Way of the Sword",
-   "link": "https://store.steampowered.com/app/2638890/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/4aa8bcfcb20173a0250f03ee15473abece15f6b0/capsule_231x87.jpg?t=1797296491",
-   "price_original": 8990,
-   "price_sale": 7192,
-   "discount": 20,
+   "title": "Call of Duty®: Modern Warfare® 4",
+   "link": "https://store.steampowered.com/app/4435490/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/733264f0bfe2db164d42ea7f7f19fd5a0b364294/capsule_231x87_japanese.jpg?t=1797360964",
+   "price_original": 9800,
+   "price_sale": 6860,
+   "discount": 30,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_814380",
+   "store": "steam",
+   "title": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "link": "https://store.steampowered.com/app/814380/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+   "price_original": 8360,
+   "price_sale": 4180,
+   "discount": 50,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": "2027-01-05T03:00:00+09:00"
+  },
+  {
+   "id": "d_steam_252490",
+   "store": "steam",
+   "title": "Rust",
+   "link": "https://store.steampowered.com/app/252490/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/252490/21aac0b6e20e1ba12f635e7deb730e32a51afbd5/capsule_231x87.jpg?t=1781536981",
+   "price_original": 4600,
+   "price_sale": 2300,
+   "discount": 50,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
@@ -5180,6 +5150,20 @@
    "ends_at": "2027-01-05T03:00:00+09:00"
   },
   {
+   "id": "d_steam_2638890",
+   "store": "steam",
+   "title": "鬼武者 Way of the Sword",
+   "link": "https://store.steampowered.com/app/2638890/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/4aa8bcfcb20173a0250f03ee15473abece15f6b0/capsule_231x87.jpg?t=1797296491",
+   "price_original": 8990,
+   "price_sale": 7192,
+   "discount": 20,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
    "id": "d_steam_1984270",
    "store": "steam",
    "title": "デジモンストーリー タイムストレンジャー",
@@ -5187,6 +5171,48 @@
    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1984270/165bf4f4ac19e57890629b2d12a5a37a21bdd1d6/capsule_231x87_japanese.jpg?t=1790325181",
    "price_original": 8910,
    "price_sale": 4455,
+   "discount": 50,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_3839710",
+   "store": "steam",
+   "title": "Winning Post 10 2026",
+   "link": "https://store.steampowered.com/app/3839710/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3839710/27b3ab5197465a1bfd0d13c6753f3570f526f1cb/capsule_231x87.jpg?t=1797402744",
+   "price_original": 10780,
+   "price_sale": 6468,
+   "discount": 40,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_3101040",
+   "store": "steam",
+   "title": "魔法少女ノ魔女裁判",
+   "link": "https://store.steampowered.com/app/3101040/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3101040/90253fb4502d30d4987d8663013a910d44e32609/capsule_231x87.jpg?t=1798311888",
+   "price_original": 3500,
+   "price_sale": 2800,
+   "discount": 20,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_881020",
+   "store": "steam",
+   "title": "GRANBLUE FANTASY: Relink",
+   "link": "https://store.steampowered.com/app/881020/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/881020/6c0fd615d362313d08d76e530ceb72265bbade2f/capsule_231x87.jpg?t=1797531405",
+   "price_original": 4840,
+   "price_sale": 2420,
    "discount": 50,
    "is_free": false,
    "upcoming": false,
@@ -5208,6 +5234,20 @@
    "ends_at": null
   },
   {
+   "id": "d_steam_2111630",
+   "store": "steam",
+   "title": "JR東日本トレインシミュレータ",
+   "link": "https://store.steampowered.com/app/2111630/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2111630/capsule_231x87.jpg?t=1797231295",
+   "price_original": 2980,
+   "price_sale": 2384,
+   "discount": 20,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
    "id": "d_steam_960170",
    "store": "steam",
    "title": "DJMAX RESPECT V",
@@ -5222,13 +5262,55 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_881020",
+   "id": "d_steam_4530370",
    "store": "steam",
-   "title": "GRANBLUE FANTASY: Relink",
-   "link": "https://store.steampowered.com/app/881020/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/881020/6c0fd615d362313d08d76e530ceb72265bbade2f/capsule_231x87.jpg?t=1797531405",
-   "price_original": 4840,
-   "price_sale": 2420,
+   "title": "Football Manager 27",
+   "link": "https://store.steampowered.com/app/4530370/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
+   "price_original": 7990,
+   "price_sale": 6392,
+   "discount": 20,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": "2027-01-05T03:00:00+09:00"
+  },
+  {
+   "id": "d_steam_1371980",
+   "store": "steam",
+   "title": "ノー レスト フォー ザ ウィケッド",
+   "link": "https://store.steampowered.com/app/1371980/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1371980/9d2efe7754b0843dddbf7c495fe55ccc69e99b6c/capsule_231x87.jpg?t=1797529489",
+   "price_original": 4620,
+   "price_sale": 3234,
+   "discount": 30,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_251570",
+   "store": "steam",
+   "title": "7 Days to Die",
+   "link": "https://store.steampowered.com/app/251570/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251570/capsule_231x87.jpg?t=1797530681",
+   "price_original": 4900,
+   "price_sale": 2695,
+   "discount": 45,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_3375780",
+   "store": "steam",
+   "title": "空の軌跡 the 1st",
+   "link": "https://store.steampowered.com/app/3375780/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3375780/c118a360f4185da6b5a62ac93d12b6bfd0235f24/capsule_231x87_japanese.jpg?t=1796669483",
+   "price_original": 8800,
+   "price_sale": 4400,
    "discount": 50,
    "is_free": false,
    "upcoming": false,
@@ -5250,76 +5332,6 @@
    "ends_at": "2027-01-05T03:00:00+09:00"
   },
   {
-   "id": "d_steam_1371980",
-   "store": "steam",
-   "title": "ノー レスト フォー ザ ウィケッド",
-   "link": "https://store.steampowered.com/app/1371980/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1371980/9d2efe7754b0843dddbf7c495fe55ccc69e99b6c/capsule_231x87.jpg?t=1797529489",
-   "price_original": 4620,
-   "price_sale": 3234,
-   "discount": 30,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_3839710",
-   "store": "steam",
-   "title": "Winning Post 10 2026",
-   "link": "https://store.steampowered.com/app/3839710/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3839710/27b3ab5197465a1bfd0d13c6753f3570f526f1cb/capsule_231x87.jpg?t=1797402744",
-   "price_original": 10780,
-   "price_sale": 6468,
-   "discount": 40,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_251570",
-   "store": "steam",
-   "title": "7 Days to Die",
-   "link": "https://store.steampowered.com/app/251570/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251570/capsule_231x87.jpg?t=1797530681",
-   "price_original": 4900,
-   "price_sale": 2695,
-   "discount": 45,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_361420",
-   "store": "steam",
-   "title": "ASTRONEER",
-   "link": "https://store.steampowered.com/app/361420/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/7d4b9d3d63fba4a91535a30dc636e98ba81b7f28/capsule_231x87_alt_assets_0.jpg?t=1797445319",
-   "price_original": 3500,
-   "price_sale": 350,
-   "discount": 90,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_2111630",
-   "store": "steam",
-   "title": "JR東日本トレインシミュレータ",
-   "link": "https://store.steampowered.com/app/2111630/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2111630/capsule_231x87.jpg?t=1797231295",
-   "price_original": 2980,
-   "price_sale": 2384,
-   "discount": 20,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
    "id": "d_steam_1462040",
    "store": "steam",
    "title": "FINAL FANTASY VII REMAKE INTERGRADE",
@@ -5334,14 +5346,14 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_4530370",
+   "id": "d_steam_1086940",
    "store": "steam",
-   "title": "Football Manager 27",
-   "link": "https://store.steampowered.com/app/4530370/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4530370/32b41d18ffaac3d2e1dc1a9c3915538db0ba3fca/header.jpg?t=1796173149",
-   "price_original": 7990,
-   "price_sale": 6392,
-   "discount": 20,
+   "title": "Baldur's Gate 3",
+   "link": "https://store.steampowered.com/app/1086940/",
+   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "price_original": 8499,
+   "price_sale": 5524,
+   "discount": 35,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
@@ -5362,6 +5374,34 @@
    "ends_at": null
   },
   {
+   "id": "d_steam_2893570",
+   "store": "steam",
+   "title": "ドラゴンクエストI＆II",
+   "link": "https://store.steampowered.com/app/2893570/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2893570/de8079bc206307f746664ac00169b7fc616182b2/capsule_231x87_japanese.jpg?t=1796315265",
+   "price_original": 7678,
+   "price_sale": 4990,
+   "discount": 35,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_361420",
+   "store": "steam",
+   "title": "ASTRONEER",
+   "link": "https://store.steampowered.com/app/361420/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/361420/7d4b9d3d63fba4a91535a30dc636e98ba81b7f28/capsule_231x87_alt_assets_0.jpg?t=1797445319",
+   "price_original": 3500,
+   "price_sale": 350,
+   "discount": 90,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
    "id": "d_steam_648800",
    "store": "steam",
    "title": "Raft",
@@ -5376,60 +5416,18 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_3375780",
-   "store": "steam",
-   "title": "空の軌跡 the 1st",
-   "link": "https://store.steampowered.com/app/3375780/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3375780/c118a360f4185da6b5a62ac93d12b6bfd0235f24/capsule_231x87_japanese.jpg?t=1796669483",
-   "price_original": 8800,
-   "price_sale": 4400,
-   "discount": 50,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_2291060",
-   "store": "steam",
-   "title": "地球防衛軍６",
-   "link": "https://store.steampowered.com/app/2291060/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2291060/7516c54b49237066e807d0f24b344c15da26670c/capsule_231x87_japanese.jpg?t=1782115538",
-   "price_original": 8980,
-   "price_sale": 3592,
-   "discount": 60,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_4968640",
-   "store": "steam",
-   "title": "Japanese Ramen Simulator",
-   "link": "https://store.steampowered.com/app/4968640/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4968640/c87a37a5d10a2ac11bf2ab4aded25ca9bc657e12/capsule_231x87.jpg?t=1795697475",
-   "price_original": 1900,
-   "price_sale": 1520,
-   "discount": 20,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
    "id": "d_steam_3240220",
    "store": "steam",
    "title": "グランド・セフト・オートV エンハンスト",
    "link": "https://store.steampowered.com/app/3240220/",
-   "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/a318bd9affe8eee32984b18794b273c256e9b2d6/capsule_231x87.jpg?t=1781187782",
    "price_original": 4380,
    "price_sale": 2190,
    "discount": 50,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
-   "ends_at": "2027-01-05T03:00:00+09:00"
+   "ends_at": null
   },
   {
    "id": "d_steam_394360",
@@ -5440,34 +5438,6 @@
    "price_original": 6990,
    "price_sale": 2097,
    "discount": 70,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_1623730",
-   "store": "steam",
-   "title": "Palworld / パルワールド",
-   "link": "https://store.steampowered.com/app/1623730/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/8842830ed7d7cde15ef094d59bd7f06e48c48955/capsule_231x87_alt_assets_4.jpg?t=1797307552",
-   "price_original": 3400,
-   "price_sale": 2380,
-   "discount": 30,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_steam_5457010",
-   "store": "steam",
-   "title": "777勇者 〜時に抗う者〜",
-   "link": "https://store.steampowered.com/app/5457010/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5457010/c7413365be2ebed477b9ed3b5474b1b4d638a4d9/capsule_231x87_japanese.jpg?t=1798016835",
-   "price_original": 850,
-   "price_sale": 680,
-   "discount": 20,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
@@ -5488,14 +5458,42 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_4348910",
+   "id": "d_steam_5457010",
    "store": "steam",
-   "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-   "link": "https://store.steampowered.com/app/4348910/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4348910/b34bac92cd37260ecead20b181eda3d0f928a373/capsule_231x87.jpg?t=1798042675",
-   "price_original": 1999,
-   "price_sale": 1799,
-   "discount": 10,
+   "title": "777勇者 〜時に抗う者〜",
+   "link": "https://store.steampowered.com/app/5457010/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5457010/c7413365be2ebed477b9ed3b5474b1b4d638a4d9/capsule_231x87_japanese.jpg?t=1798016835",
+   "price_original": 850,
+   "price_sale": 680,
+   "discount": 20,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_2291060",
+   "store": "steam",
+   "title": "地球防衛軍６",
+   "link": "https://store.steampowered.com/app/2291060/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2291060/7516c54b49237066e807d0f24b344c15da26670c/capsule_231x87_japanese.jpg?t=1782115538",
+   "price_original": 8980,
+   "price_sale": 3592,
+   "discount": 60,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
+   "id": "d_steam_4570720",
+   "store": "steam",
+   "title": "ドラゴンソード:アウェイクニング",
+   "link": "https://store.steampowered.com/app/4570720/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4570720/ad4778acc2facf46b58f6c66492e925c9efd5cb7/capsule_231x87.jpg?t=1797472374",
+   "price_original": 3480,
+   "price_sale": 2610,
+   "discount": 25,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
@@ -5516,27 +5514,27 @@
    "ends_at": null
   },
   {
-   "id": "d_steam_1478500",
+   "id": "d_steam_4348910",
    "store": "steam",
-   "title": "Big Walk",
-   "link": "https://store.steampowered.com/app/1478500/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/44da9fb07ebe477387355d7fce29560b55125cce/capsule_231x87.jpg?t=1785911674",
-   "price_original": 2300,
-   "price_sale": 1725,
-   "discount": 25,
+   "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+   "link": "https://store.steampowered.com/app/4348910/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4348910/b34bac92cd37260ecead20b181eda3d0f928a373/capsule_231x87.jpg?t=1798042675",
+   "price_original": 1999,
+   "price_sale": 1799,
+   "discount": 10,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
    "ends_at": null
   },
   {
-   "id": "d_steam_1086940",
+   "id": "d_steam_2499860",
    "store": "steam",
-   "title": "Baldur's Gate 3",
-   "link": "https://store.steampowered.com/app/1086940/",
-   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/3dd81008e9c385caf68152450c22353f6a8abec9/capsule_231x87.jpg?t=1797422384",
-   "price_original": 8499,
-   "price_sale": 5524,
+   "title": "ドラゴンクエストVII Reimagined",
+   "link": "https://store.steampowered.com/app/2499860/",
+   "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2499860/6a2192954e14893384b6dd2c276bc74b131c1fd6/capsule_231x87_japanese.jpg?t=1796383556",
+   "price_original": 8778,
+   "price_sale": 5705,
    "discount": 35,
    "is_free": false,
    "upcoming": false,
@@ -5964,6 +5962,20 @@
    "ends_at": null
   },
   {
+   "id": "d_ps_UP6360-PPSA23126_00-0112788005082769",
+   "store": "ps",
+   "title": "Palworld / パルワールド",
+   "link": "https://store.playstation.com/ja-jp/product/UP6360-PPSA23126_00-0112788005082769",
+   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1504/f4c809832799cb278e088d6c773ebf9c90f4e30e8ffea961.png",
+   "price_original": 3400,
+   "price_sale": 2380,
+   "discount": 30,
+   "is_free": false,
+   "upcoming": false,
+   "starts_at": null,
+   "ends_at": null
+  },
+  {
    "id": "d_ps_JP0700-PPSA23905_00-MAINGAME00000000",
    "store": "ps",
    "title": "CODE VEIN II",
@@ -5986,20 +5998,6 @@
    "price_original": 4840,
    "price_sale": 4114,
    "discount": 15,
-   "is_free": false,
-   "upcoming": false,
-   "starts_at": null,
-   "ends_at": null
-  },
-  {
-   "id": "d_ps_UP6360-PPSA23126_00-0112788005082769",
-   "store": "ps",
-   "title": "Palworld / パルワールド",
-   "link": "https://store.playstation.com/ja-jp/product/UP6360-PPSA23126_00-0112788005082769",
-   "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1504/f4c809832799cb278e088d6c773ebf9c90f4e30e8ffea961.png",
-   "price_original": 3400,
-   "price_sale": 2380,
-   "discount": 30,
    "is_free": false,
    "upcoming": false,
    "starts_at": null,
